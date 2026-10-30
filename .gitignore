@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+checkpoints/
+*.pth
+calibration.json
+predictions.csv
